@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const score1=parseFloat(prompt("Enter score1"))
+    const score2=parseFloat(prompt("Enter score2"))
+    const score3=parseFloat(prompt("Enter score3"))
+    const score4=parseFloat(prompt("Enter score4"))
+    const score5=parseFloat(prompt("Enter score5"))
+
+    document.write(`Taotal score : ${score1+score2+score3+score4+score5}<br>`)
+
+    const average=(score1+score2+score3+score4+score5)/5
+    document.write(`average is : ${average}<br>`)
+
+    if(average<50){
+        document.write(`Grade F`)
+    }else if(average<60){
+        document.write(`Grade E`)
+    }else if(average<70){
+        document.write(`Grade D`)
+    }else if(average<80){
+        document.write(`Grade C`)
+    }else if(average<90){
+        document.write(`Grade B`)
+    }else if(average<=100){
+        document.write(`Grade A`)
+    }else{
+        document.write(`Too much average`)
+    }
+</script>
+</html>

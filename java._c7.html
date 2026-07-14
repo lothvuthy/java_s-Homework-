@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .card{
+            width: 250px;
+            height: 300px;
+            margin: 30px auto;
+            border-radius: 5px;
+            border: 1px solid black;
+        }
+        .card1{
+                width: 100%;
+                height: 60%;
+                background-color: blue;
+                border-radius: 5px 5px 0px 0px;
+            }
+        .imgage{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .text{
+            padding: 8px;
+        }
+        .button{
+            padding: 10px;
+            width: 100%;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1 id="text">hello word</h1>
+    <div class="cont">container 1</div>
+    <div class="cont">container 1</div> -->
+    <div id="card" class="card">
+    </div>
+</body>
+<script>
+    // const textElement=document.getElementById('text')
+    // const container=document.getElementsByClassName('cont')
+    // const querySelector=document.querySelector('#text')
+    // const querySelectorAll=document.querySelectorAll('.cont')
+    // console.log(textElement)
+    // console.log(container)
+    // console.log(querySelector)
+    // console.log(querySelectorAll)
+    const cardimg=document.getElementById('card')
+    console.log(cardimg)
+
+    const product={
+        name: "សួនកំសាន្ត",
+        pay: "price= 5$",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgJ0rpyfWkY2Jr7XCZgSJ4dFKhB8cup5-oVNQlwnh25A&s=10"
+    }
+    card.innerHTML=`
+     <div class="card1">
+            <img class="imgage" src="${product.img}" alt="">
+        </div>
+       <div class="text">
+        <p>${product.name}</p>
+        <p>${product.pay}</p>
+        <button class="button">Add to card</button>
+       </div>
+    `
+</script>
+</html>

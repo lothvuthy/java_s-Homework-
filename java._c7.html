@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
+    
+    <!-- <style>
         *{
             padding: 0;
             margin: 0;
@@ -36,14 +37,16 @@
             width: 100%;
             margin-top: 5px;
         }
-    </style>
+    </style> -->
 </head>
 <body>
     <!-- <h1 id="text">hello word</h1>
     <div class="cont">container 1</div>
     <div class="cont">container 1</div> -->
-    <div id="card" class="card">
-    </div>
+    <!-- <div id="card" class="card">
+    </div> -->
+    <h1 id="text">hello word</h1>
+    <button id="btn">Click Me</button>
 </body>
 <script>
     // const textElement=document.getElementById('text')
@@ -54,23 +57,34 @@
     // console.log(container)
     // console.log(querySelector)
     // console.log(querySelectorAll)
-    const cardimg=document.getElementById('card')
-    console.log(cardimg)
+    // const cardimg=document.getElementById('card')
+    // console.log(cardimg)
 
-    const product={
-        name: "សួនកំសាន្ត",
-        pay: "price= 5$",
-        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgJ0rpyfWkY2Jr7XCZgSJ4dFKhB8cup5-oVNQlwnh25A&s=10"
-    }
-    card.innerHTML=`
-     <div class="card1">
-            <img class="imgage" src="${product.img}" alt="">
-        </div>
-       <div class="text">
-        <p>${product.name}</p>
-        <p>${product.pay}</p>
-        <button class="button">Add to card</button>
-       </div>
-    `
+    // const product={
+    //     name: "សួនកំសាន្ត",
+    //     pay: "price= 5$",
+    //     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgJ0rpyfWkY2Jr7XCZgSJ4dFKhB8cup5-oVNQlwnh25A&s=10"
+    // }
+    // card.innerHTML=`
+    //  <div class="card1">
+    //         <img class="imgage" src="${product.img}" alt="">
+    //     </div>
+    //    <div class="text">
+    //     <p>${product.name}</p>
+    //     <p>${product.pay}</p>
+    //     <button class="button">Add to card</button>
+    //    </div>
+    // `
+    const button=document.getElementById("btn")
+    const text=document.getElementById('text')
+    
+    btn.addEventListener("click",()=>{
+        // text.style.color='red'
+        if(text.style.color=="red"){
+            text.style.color="blue"
+        }else{
+            text.style.color='red'
+        }
+    })
 </script>
 </html>

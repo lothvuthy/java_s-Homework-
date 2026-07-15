@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <form class="w-25 h-auto m-auto mt-3 bg-info p-2" action="">
+        <h3 class="text-center">Register form</h3>
+        <label for="email">Email</label>
+        <input id="email" class="form-control" type="email">
+        <label for="password">password</label>
+        <input id="password" class="form-control" type="password">
+        <label for="cf">conferm oassword</label>
+        <input id="cf" class="form-control" type="password">
+
+        <button id="register_btn" class="btn btn-primary w-100 h-auto mb-2 mt-3">register</button>
+
+    </form>
+    <table class="table table-bordered w-25 h-auto m-auto mt-3 bg-info p-2">
+        <thead>
+            <tr>
+                <th>email</th>
+                <th>password</th>
+                <th>cfPassword</th>
+            </tr>
+        </thead>
+        <tbody id="show">
+        </tbody>
+       </table>
+</body>
+<script>
+    const email=document.getElementById('email')
+    const password=document.getElementById('password')
+    const cfPassword=document.getElementById('cf')
+    const register_btn=document.getElementById('register_btn')
+    const showResult=document.getElementById('show')
+
+    register_btn.addEventListener("click",onclickregister)
+
+    function onclickregister(e){
+        e.preventDefault();
+        const emailValue=email.value;
+        const passwordValue=password.value;
+        const cfpasswordValue=cfPassword.value; 
+
+        showResult.innerHTML=`
+            <tr>
+                <td>${emailValue}</td>
+                <td>${passwordValue}</td>
+                <td>${cfpasswordValue}</td>
+            </tr>`
+    }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>

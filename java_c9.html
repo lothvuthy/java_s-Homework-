@@ -7,17 +7,40 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
-    <input type="text" name="" id="text">
+    <!-- <input type="text" name="" id="text"> -->
+     <div class="w-25 h-auto m-auto mt-3">
+    <input class="input mb-2" name="text" type="text" placeholder="text">
+     <input class="input mb-2" name="username" type="text" placeholder="username">
+     <input class="input mb-2" name="phone" type="text" placeholder="phone">
+     </div>
 </body>
 <script>
-    const text=document.getElementById('text')
-
+    // const text=document.getElementById('text')
+    // can ues any one that you want to use
     // text.addEventListener("input",()=>{
     //     console.log(text.value)
     // })
-     text.addEventListener("input",(e)=>{
-        console.log(e.target.value)
-    })
+    // text.addEventListener("input",(e)=>{
+    //     console.log(e.target.value)
+    // })
+    const input=document.querySelector('.input')
+    let data={
+        text:"",
+        useranme:"",
+        phone:""
+    }
+
+    // input.forEach((i),()=>{
+    //     i.addEvenListener(('input',(e)=>{
+    //         const name=e.taget.name;
+    //         const value=e.taget.value;
+
+    //         data[name]=value;
+
+    //         console.log(data)
+
+    //     })
+    // })
 </script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </html>
